@@ -6,6 +6,16 @@ __pycache__/
 venv/
 env/
 .eggs/
+pip-wheel-metadata/
+*.egg
+*.whl
+*.pyc
+.python-version
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
 
 # ---- 前端（Node / Vite）----
 node_modules/
@@ -13,8 +23,6 @@ node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-
-# ---- 构建产物 ----
 dist/
 build/
 
@@ -22,10 +30,20 @@ build/
 output/
 *.csv
 视频.json
+*.db
+*.sqlite3
+*.log
+nohup.out
 
 # ---- 系统 / IDE ----
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
-*.log
+*.sublime-workspace
+*.sublime-project
+
+# ---- 环境 / 密钥 ----
+.env
+.env.*.local
+secrets/
