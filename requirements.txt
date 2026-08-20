@@ -1,0 +1,5 @@
+# douying_crawler 完整 Python 依赖
+DrissionPage>=4.1.0   # 浏览器驱动 + 接口监听（采集核心）
+pyautogui>=0.9.54     # 屏幕滚动定位
+fastapi>=0.115        # Web 版后端框架
+uvicorn>=0.30         # ASGI 服务器
